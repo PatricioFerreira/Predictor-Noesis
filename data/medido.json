@@ -1,36 +1,37 @@
 {
- "generado": "2026-11-28T19:50:35.590977+00:00",
+ "generado": "2026-11-28T20:00:35.544140+00:00",
  "zonas": {
   "salto": {
    "estacion": "SUSO",
    "actual": {
-    "t": "2026-11-28T16:00:00-03:00",
-    "hora": "16:00",
+    "t": "2026-11-28T17:00:00-03:00",
+    "hora": "17:00",
     "temp": 32,
-    "presion": 1013.1,
-    "humedad": 21,
+    "presion": 1012,
+    "humedad": 24,
     "vientoKmh": 13,
-    "vientoDir": 110,
+    "vientoDir": 100,
     "nubosidad": 0,
     "fenomeno": null,
     "cielo": "sol",
     "fuente": "METAR SUSO (aeropuerto)",
-    "previsto": 31.9,
-    "desvio": 0.1,
-    "presionPrevista": 1012.7,
-    "desvioPresion": 0.4,
-    "previstoCorregido": 29.1
+    "previsto": 31.6,
+    "desvio": 0.4,
+    "presionPrevista": 1012.2,
+    "presionSynop": 1013.1,
+    "desvioPresion": -0.2,
+    "previstoCorregido": 28.8
    },
    "dias": [
     {
      "fecha": "2026-11-24",
      "tmax": 28,
      "tmin": 27,
-     "n": 3,
+     "n": 2,
      "completo": false,
      "mm": 0.0,
      "vientoKmh": 13,
-     "vientoDir": 232,
+     "vientoDir": 222,
      "humedad": null,
      "presionMin": null,
      "mmFuente": "pluviómetro CTM Salto"
@@ -76,15 +77,15 @@
     },
     {
      "fecha": "2026-11-28",
-     "tmax": 31.7,
+     "tmax": 32,
      "tmin": 13.6,
-     "n": 17,
+     "n": 18,
      "completo": false,
      "mm": 0.0,
      "vientoKmh": 14,
-     "vientoDir": 123,
-     "humedad": 58,
-     "presionMin": 1013.1,
+     "vientoDir": 121,
+     "humedad": 56,
+     "presionMin": 1012,
      "mmFuente": "pluviómetro CTM Salto"
     }
    ],
@@ -361,18 +362,13 @@
     }
    ],
    "sesgo": {
-    "temp": 2.84,
-    "nTemp": 123,
-    "presion": -0.62,
-    "nPresion": 123,
+    "temp": 2.82,
+    "nTemp": 124,
+    "presion": -0.61,
+    "nPresion": 124,
     "dias": 7
    },
    "horariaCorregida": [
-    {
-     "t": "2026-11-28T16:00",
-     "temp": 29.1,
-     "hPa": 1013.3
-    },
     {
      "t": "2026-11-28T17:00",
      "temp": 28.8,
@@ -487,23 +483,24 @@
      "t": "2026-11-29T15:00",
      "temp": 30.8,
      "hPa": 1012.9
+    },
+    {
+     "t": "2026-11-29T16:00",
+     "temp": 30.8,
+     "hPa": 1012.3
     }
    ],
    "represa": {
     "fuente": "CTM Salto Grande, temperatura ambiente en la represa",
     "ultimo": {
-     "t": "2026-11-28T16:00:00-03:00",
-     "temp": 33.07,
-     "embalse": 34.06,
-     "restitucion": 10.81,
-     "turbinado": 7.377,
-     "vertido": 2.62
+     "t": "2026-11-28T17:00:00-03:00",
+     "temp": 0.0,
+     "embalse": 0.0,
+     "restitucion": 0.0,
+     "turbinado": null,
+     "vertido": null
     },
     "horario": [
-     {
-      "t": "2026-11-27T16:00:00-03:00",
-      "temp": 31.6
-     },
      {
       "t": "2026-11-27T17:00:00-03:00",
       "temp": 32.58
@@ -599,6 +596,10 @@
      {
       "t": "2026-11-28T16:00:00-03:00",
       "temp": 33.07
+     },
+     {
+      "t": "2026-11-28T17:00:00-03:00",
+      "temp": 0.0
      }
     ],
     "dias": [
@@ -606,13 +607,13 @@
       "fecha": "2026-11-27",
       "tmax": 32.82,
       "tmin": 25.01,
-      "n": 8
+      "n": 7
      },
      {
       "fecha": "2026-11-28",
       "tmax": 33.55,
-      "tmin": 20.86,
-      "n": 17
+      "tmin": 0.0,
+      "n": 18
      }
     ]
    }
@@ -640,14 +641,14 @@
    "dias": [
     {
      "fecha": "2026-11-24",
-     "tmax": 27,
+     "tmax": 26,
      "tmin": 18,
-     "n": 9,
+     "n": 8,
      "completo": false,
      "mm": null,
      "vientoKmh": 37,
-     "vientoDir": 188,
-     "humedad": 56,
+     "vientoDir": 181,
+     "humedad": 58,
      "presionMin": 1008
     },
     {
@@ -972,18 +973,13 @@
     }
    ],
    "sesgo": {
-    "temp": 0.67,
-    "nTemp": 126,
+    "temp": 0.66,
+    "nTemp": 127,
     "presion": -0.33,
-    "nPresion": 126,
+    "nPresion": 127,
     "dias": 7
    },
    "horariaCorregida": [
-    {
-     "t": "2026-11-28T16:00",
-     "temp": 28.3,
-     "hPa": 1014.2
-    },
     {
      "t": "2026-11-28T17:00",
      "temp": 28.0,
@@ -1098,40 +1094,46 @@
      "t": "2026-11-29T15:00",
      "temp": 29.5,
      "hPa": 1014.7
+    },
+    {
+     "t": "2026-11-29T16:00",
+     "temp": 28.9,
+     "hPa": 1014.4
     }
    ]
   },
   "este": {
    "estacion": "SULS",
    "actual": {
-    "t": "2026-11-28T16:00:00-03:00",
-    "hora": "16:00",
-    "temp": 31,
-    "presion": 1014.8,
-    "humedad": 27,
-    "vientoKmh": 17,
-    "vientoDir": 210,
+    "t": "2026-11-28T17:00:00-03:00",
+    "hora": "17:00",
+    "temp": 30,
+    "presion": 1014,
+    "humedad": 33,
+    "vientoKmh": 15,
+    "vientoDir": 180,
     "nubosidad": 1,
     "fenomeno": null,
     "cielo": "sol",
     "fuente": "METAR SULS (aeropuerto)",
-    "previsto": 28.5,
-    "desvio": 2.5,
-    "presionPrevista": 1014.3,
-    "desvioPresion": 0.5,
-    "previstoCorregido": 29.1
+    "previsto": 27.8,
+    "desvio": 2.2,
+    "presionPrevista": 1014.2,
+    "presionSynop": 1014.8,
+    "desvioPresion": -0.2,
+    "previstoCorregido": 28.4
    },
    "dias": [
     {
      "fecha": "2026-11-24",
-     "tmax": 28,
+     "tmax": 27,
      "tmin": 17,
-     "n": 9,
+     "n": 8,
      "completo": false,
      "mm": null,
      "vientoKmh": 43,
-     "vientoDir": 207,
-     "humedad": 56,
+     "vientoDir": 202,
+     "humedad": 58,
      "presionMin": 1007
     },
     {
@@ -1174,13 +1176,13 @@
      "fecha": "2026-11-28",
      "tmax": 30.4,
      "tmin": 14.9,
-     "n": 17,
+     "n": 18,
      "completo": false,
      "mm": 0.0,
      "vientoKmh": 18,
-     "vientoDir": 336,
-     "humedad": 56,
-     "presionMin": 1014.6
+     "vientoDir": 330,
+     "humedad": 54,
+     "presionMin": 1014
     }
    ],
    "synop": [
@@ -1456,18 +1458,13 @@
     }
    ],
    "sesgo": {
-    "temp": -0.62,
-    "nTemp": 129,
-    "presion": 0.67,
-    "nPresion": 129,
+    "temp": -0.63,
+    "nTemp": 130,
+    "presion": 0.66,
+    "nPresion": 130,
     "dias": 7
    },
    "horariaCorregida": [
-    {
-     "t": "2026-11-28T16:00",
-     "temp": 29.1,
-     "hPa": 1013.6
-    },
     {
      "t": "2026-11-28T17:00",
      "temp": 28.4,
@@ -1582,6 +1579,11 @@
      "t": "2026-11-29T15:00",
      "temp": 29.8,
      "hPa": 1014.6
+    },
+    {
+     "t": "2026-11-29T16:00",
+     "temp": 29.2,
+     "hPa": 1014.3
     }
    ]
   }
