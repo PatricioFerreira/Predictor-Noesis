@@ -6098,3 +6098,6 @@ corrida,zona,hora_dato,temp_medida,temp_pronosticada,desvio,presion_hPa,presion_
 2026-11-29 20:49,salto,20:00,28,28.3,-0.3,1012.0,1011.7,0.3,40,6,130,7.91,31.36,METAR SUSO (aeropuerto)
 2026-11-29 20:49,montevideo,20:00,25,25.8,-0.8,1014.6,1014.3,0.3,74,15,100,,,METAR SUMU (aeropuerto)
 2026-11-29 20:49,este,20:00,26,23.8,2.2,1015.5,1015.8,-0.3,54,17,90,,,METAR SULS (aeropuerto)
+2026-11-29 21:40,salto,21:00,26,27.0,-1.0,1012.5,1012.2,0.3,48,7,160,7.96,26.96,METAR SUSO (aeropuerto)
+2026-11-29 21:40,montevideo,21:00,23,25.6,-2.6,1015.1,1014.9,0.2,78,4,,,,METAR SUMU (aeropuerto)
+2026-11-29 21:40,este,21:00,24,22.4,1.6,1016.0,1016.5,-0.5,61,17,80,,,METAR SULS (aeropuerto)
