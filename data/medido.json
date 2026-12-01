@@ -1,33 +1,33 @@
 {
- "generado": "2026-12-01T13:04:52.774658+00:00",
+ "generado": "2026-12-01T14:04:52.805805+00:00",
  "zonas": {
   "salto": {
    "estacion": "SUSO",
    "actual": {
-    "t": "2026-12-01T10:00:00-03:00",
-    "hora": "10:00",
+    "t": "2026-12-01T11:00:00-03:00",
+    "hora": "11:00",
     "temp": 21,
-    "presion": 1008,
-    "humedad": 100,
-    "vientoKmh": 6,
-    "vientoDir": 210,
-    "nubosidad": 4,
-    "fenomeno": "TSRA",
+    "presion": 1005,
+    "humedad": 94,
+    "vientoKmh": 15,
+    "vientoDir": 100,
+    "nubosidad": 3,
+    "fenomeno": "-TSRA",
     "cielo": "tormenta",
     "fuente": "METAR SUSO (aeropuerto)",
-    "presionSynop": 1008.8
+    "presionSynop": 1008.6
    },
    "dias": [
     {
      "fecha": "2026-11-27",
      "tmax": 32,
-     "tmin": 28,
-     "n": 9,
+     "tmin": 29,
+     "n": 8,
      "completo": false,
      "mm": 0.0,
      "vientoKmh": 20,
-     "vientoDir": 127,
-     "humedad": 29,
+     "vientoDir": 134,
+     "humedad": 28,
      "presionMin": 1013,
      "mmFuente": "pluviómetro CTM Salto"
     },
@@ -48,12 +48,12 @@
      "fecha": "2026-11-29",
      "tmax": 33.6,
      "tmin": 13.9,
-     "n": 19,
+     "n": 18,
      "completo": true,
      "mm": 0.0,
      "vientoKmh": 11,
-     "vientoDir": 115,
-     "humedad": 45,
+     "vientoDir": 114,
+     "humedad": 43,
      "presionMin": 1011.8,
      "mmFuente": "pluviómetro CTM Salto"
     },
@@ -74,22 +74,17 @@
      "fecha": "2026-12-01",
      "tmax": 24.4,
      "tmin": 20.8,
-     "n": 12,
+     "n": 13,
      "completo": false,
-     "mm": 3.0,
-     "vientoKmh": 11,
-     "vientoDir": 138,
-     "humedad": 81,
-     "presionMin": 1006.5,
+     "mm": 9.0,
+     "vientoKmh": 15,
+     "vientoDir": 127,
+     "humedad": 82,
+     "presionMin": 1005,
      "mmFuente": "pluviómetro CTM Salto"
     }
    ],
    "synop": [
-    {
-     "t": "2026-11-29T05:00:00-03:00",
-     "temp": 14.1,
-     "hPa": 1014.6
-    },
     {
      "t": "2026-11-29T06:00:00-03:00",
      "temp": 13.9,
@@ -349,20 +344,25 @@
      "t": "2026-12-01T09:00:00-03:00",
      "temp": 21.6,
      "hPa": 1008.8
+    },
+    {
+     "t": "2026-12-01T10:00:00-03:00",
+     "temp": 21.2,
+     "hPa": 1008.6
     }
    ],
    "sesgo": {
-    "temp": 3.25,
-    "nTemp": 123,
-    "presion": -0.59,
-    "nPresion": 123,
+    "temp": 3.27,
+    "nTemp": 122,
+    "presion": -0.6,
+    "nPresion": 122,
     "dias": 7
    },
    "horariaCorregida": [],
    "represa": {
     "fuente": "CTM Salto Grande, temperatura ambiente en la represa",
     "ultimo": {
-     "t": "2026-12-01T10:00:00-03:00",
+     "t": "2026-12-01T11:00:00-03:00",
      "temp": 0.0,
      "embalse": 0.0,
      "restitucion": 0.0,
@@ -370,10 +370,6 @@
      "vertido": null
     },
     "horario": [
-     {
-      "t": "2026-11-30T10:00:00-03:00",
-      "temp": 29.89
-     },
      {
       "t": "2026-11-30T11:00:00-03:00",
       "temp": 31.85
@@ -468,6 +464,10 @@
      },
      {
       "t": "2026-12-01T10:00:00-03:00",
+      "temp": 23.06
+     },
+     {
+      "t": "2026-12-01T11:00:00-03:00",
       "temp": 0.0
      }
     ],
@@ -476,13 +476,13 @@
       "fecha": "2026-11-30",
       "tmax": 37.95,
       "tmin": 26.47,
-      "n": 14
+      "n": 13
      },
      {
       "fecha": "2026-12-01",
       "tmax": 28.18,
       "tmin": 0.0,
-      "n": 11
+      "n": 12
      }
     ]
    }
@@ -490,30 +490,30 @@
   "montevideo": {
    "estacion": "SUMU",
    "actual": {
-    "t": "2026-12-01T10:00:00-03:00",
-    "hora": "10:00",
-    "temp": 28,
-    "presion": 1007,
-    "humedad": 66,
-    "vientoKmh": 19,
+    "t": "2026-12-01T11:00:00-03:00",
+    "hora": "11:00",
+    "temp": 30,
+    "presion": 1006,
+    "humedad": 59,
+    "vientoKmh": 17,
     "vientoDir": 360,
     "nubosidad": 4,
     "fenomeno": null,
     "cielo": "cubierto",
     "fuente": "METAR SUMU (aeropuerto)",
-    "presionSynop": 1007.5
+    "presionSynop": 1007.2
    },
    "dias": [
     {
      "fecha": "2026-11-27",
      "tmax": 28,
      "tmin": 17,
-     "n": 13,
+     "n": 12,
      "completo": false,
      "mm": null,
      "vientoKmh": 19,
-     "vientoDir": 125,
-     "humedad": 56,
+     "vientoDir": 131,
+     "humedad": 57,
      "presionMin": 1016
     },
     {
@@ -554,23 +554,18 @@
     },
     {
      "fecha": "2026-12-01",
-     "tmax": 28,
+     "tmax": 30,
      "tmin": 22.0,
-     "n": 11,
+     "n": 12,
      "completo": false,
      "mm": 0.0,
      "vientoKmh": 22,
-     "vientoDir": 14,
-     "humedad": 81,
-     "presionMin": 1007
+     "vientoDir": 13,
+     "humedad": 79,
+     "presionMin": 1006
     }
    ],
    "synop": [
-    {
-     "t": "2026-11-29T05:00:00-03:00",
-     "temp": 18.2,
-     "hPa": 1016.3
-    },
     {
      "t": "2026-11-29T06:00:00-03:00",
      "temp": 17.0,
@@ -830,13 +825,18 @@
      "t": "2026-12-01T09:00:00-03:00",
      "temp": 26.8,
      "hPa": 1007.5
+    },
+    {
+     "t": "2026-12-01T10:00:00-03:00",
+     "temp": 28.5,
+     "hPa": 1007.2
     }
    ],
    "sesgo": {
-    "temp": 0.52,
-    "nTemp": 123,
-    "presion": -0.47,
-    "nPresion": 123,
+    "temp": 0.53,
+    "nTemp": 122,
+    "presion": -0.48,
+    "nPresion": 122,
     "dias": 7
    },
    "horariaCorregida": []
@@ -844,30 +844,30 @@
   "este": {
    "estacion": "SULS",
    "actual": {
-    "t": "2026-12-01T10:00:00-03:00",
-    "hora": "10:00",
-    "temp": 29,
-    "presion": 1007,
-    "humedad": 70,
-    "vientoKmh": 11,
+    "t": "2026-12-01T11:00:00-03:00",
+    "hora": "11:00",
+    "temp": 32,
+    "presion": 1006,
+    "humedad": 56,
+    "vientoKmh": 7,
     "vientoDir": 70,
-    "nubosidad": 0,
+    "nubosidad": 4,
     "fenomeno": null,
-    "cielo": "sol",
+    "cielo": "cubierto",
     "fuente": "METAR SULS (aeropuerto)",
-    "presionSynop": 1008.2
+    "presionSynop": 1007.8
    },
    "dias": [
     {
      "fecha": "2026-11-27",
      "tmax": 28,
      "tmin": 17,
-     "n": 13,
+     "n": 12,
      "completo": false,
      "mm": null,
      "vientoKmh": 22,
-     "vientoDir": 148,
-     "humedad": 52,
+     "vientoDir": 150,
+     "humedad": 53,
      "presionMin": 1015
     },
     {
@@ -885,12 +885,12 @@
     {
      "fecha": "2026-11-29",
      "tmax": 31.2,
-     "tmin": 17.6,
+     "tmin": 18,
      "n": 24,
      "completo": true,
      "mm": 0.0,
      "vientoKmh": 29,
-     "vientoDir": 81,
+     "vientoDir": 82,
      "humedad": 63,
      "presionMin": 1014.9
     },
@@ -908,23 +908,18 @@
     },
     {
      "fecha": "2026-12-01",
-     "tmax": 29,
+     "tmax": 32,
      "tmin": 21.7,
-     "n": 11,
+     "n": 12,
      "completo": false,
      "mm": 0.0,
      "vientoKmh": 22,
-     "vientoDir": 31,
-     "humedad": 83,
-     "presionMin": 1007
+     "vientoDir": 33,
+     "humedad": 80,
+     "presionMin": 1006
     }
    ],
    "synop": [
-    {
-     "t": "2026-11-29T05:00:00-03:00",
-     "temp": 17.6,
-     "hPa": 1016.4
-    },
     {
      "t": "2026-11-29T06:00:00-03:00",
      "temp": 18.7,
@@ -1184,13 +1179,18 @@
      "t": "2026-12-01T09:00:00-03:00",
      "temp": 27.4,
      "hPa": 1008.2
+    },
+    {
+     "t": "2026-12-01T10:00:00-03:00",
+     "temp": 28.7,
+     "hPa": 1007.8
     }
    ],
    "sesgo": {
-    "temp": -0.81,
-    "nTemp": 123,
-    "presion": 0.67,
-    "nPresion": 123,
+    "temp": -0.8,
+    "nTemp": 122,
+    "presion": 0.66,
+    "nPresion": 122,
     "dias": 7
    },
    "horariaCorregida": []
@@ -1198,150 +1198,150 @@
  },
  "cuencaLluvia": {
   "n": 75,
-  "promedio24h": 2.7,
-  "promedio72h": 2.7,
+  "promedio24h": 7.5,
+  "promedio72h": 7.5,
   "max72h": {
-   "n": "Los Conquistadores",
-   "lat": -30.590296,
-   "lon": -58.468999,
-   "lluvia24h": 36.0,
-   "lluvia72h": 36.0,
-   "t": "2026-12-01T09:15:00-03:00"
+   "n": "Cazadores Correntinos",
+   "lat": -29.98349,
+   "lon": -58.295964,
+   "lluvia24h": 44.0,
+   "lluvia72h": 44.0,
+   "t": "2026-12-01T10:15:00-03:00"
   },
   "top": [
-   {
-    "n": "Los Conquistadores",
-    "lat": -30.590296,
-    "lon": -58.468999,
-    "lluvia24h": 36.0,
-    "lluvia72h": 36.0,
-    "t": "2026-12-01T09:15:00-03:00"
-   },
    {
     "n": "Cazadores Correntinos",
     "lat": -29.98349,
     "lon": -58.295964,
-    "lluvia24h": 31.0,
-    "lluvia72h": 31.0,
-    "t": "2026-12-01T09:15:00-03:00"
-   },
-   {
-    "n": "Mocoret&#xE1; Medio",
-    "lat": -30.214445,
-    "lon": -57.966907,
-    "lluvia24h": 18.0,
-    "lluvia72h": 18.0,
-    "t": "2026-12-01T09:15:00-03:00"
-   },
-   {
-    "n": "San Jaime",
-    "lat": -30.337372,
-    "lon": -58.317145,
-    "lluvia24h": 15.0,
-    "lluvia72h": 15.0,
-    "t": "2026-12-01T09:30:00-03:00"
-   },
-   {
-    "n": "Federación",
-    "lat": null,
-    "lon": null,
-    "lluvia24h": 12.0,
-    "lluvia72h": 12.0,
-    "t": "2026-12-01T09:30:00-03:00"
-   },
-   {
-    "n": "Federaci&#xF3;n",
-    "lat": -30.992189,
-    "lon": -57.913847,
-    "lluvia24h": 12.0,
-    "lluvia72h": 12.0,
-    "t": "2026-12-01T09:30:00-03:00"
-   },
-   {
-    "n": "Chajar&#xED;",
-    "lat": -30.776241,
-    "lon": -58.141889,
-    "lluvia24h": 12.0,
-    "lluvia72h": 12.0,
-    "t": "2026-12-01T09:15:00-03:00"
-   },
-   {
-    "n": "Dayman Ruta 3",
-    "lat": -31.459,
-    "lon": -57.903,
-    "lluvia24h": 8.0,
-    "lluvia72h": 8.0,
-    "t": "2026-12-01T09:30:00-03:00"
-   },
-   {
-    "n": "Solari",
-    "lat": -29.377358,
-    "lon": -58.193534,
-    "lluvia24h": 8.0,
-    "lluvia72h": 8.0,
-    "t": "2026-12-01T09:30:00-03:00"
-   },
-   {
-    "n": "Libertad",
-    "lat": -30.014261,
-    "lon": -57.85945,
-    "lluvia24h": 6.0,
-    "lluvia72h": 6.0,
-    "t": "2026-12-01T09:00:00-03:00"
-   },
-   {
-    "n": "El Trompo",
-    "lat": -30.971026,
-    "lon": -58.247317,
-    "lluvia24h": 6.0,
-    "lluvia72h": 6.0,
-    "t": "2026-12-01T09:00:00-03:00"
+    "lluvia24h": 44.0,
+    "lluvia72h": 44.0,
+    "t": "2026-12-01T10:15:00-03:00"
    },
    {
     "n": "Curuz&#xFA; Cuati&#xE1;",
     "lat": -29.787069,
     "lon": -58.070281,
-    "lluvia24h": 6.0,
-    "lluvia72h": 6.0,
-    "t": "2026-12-01T09:15:00-03:00"
+    "lluvia24h": 43.0,
+    "lluvia72h": 43.0,
+    "t": "2026-12-01T10:15:00-03:00"
    },
    {
-    "n": "Salto",
-    "lat": -31.38978,
-    "lon": -57.977472,
-    "lluvia24h": 3.0,
-    "lluvia72h": 3.0,
-    "t": "2026-12-01T09:30:00-03:00"
+    "n": "Los Conquistadores",
+    "lat": -30.590296,
+    "lon": -58.468999,
+    "lluvia24h": 41.0,
+    "lluvia72h": 41.0,
+    "t": "2026-12-01T10:15:00-03:00"
    },
    {
-    "n": "Puerto Concordia",
-    "lat": -31.404212,
-    "lon": -58.002561,
-    "lluvia24h": 3.0,
-    "lluvia72h": 3.0,
-    "t": "2026-12-01T09:30:00-03:00"
+    "n": "Solari",
+    "lat": -29.377358,
+    "lon": -58.193534,
+    "lluvia24h": 34.0,
+    "lluvia72h": 34.0,
+    "t": "2026-12-01T10:30:00-03:00"
    },
    {
-    "n": "Guaviy&#xFA; de Arapey",
-    "lat": -31.037601,
-    "lon": -56.635879,
-    "lluvia24h": 3.0,
-    "lluvia72h": 3.0,
-    "t": "2026-12-01T09:30:00-03:00"
+    "n": "Mocoret&#xE1; Medio",
+    "lat": -30.214445,
+    "lon": -57.966907,
+    "lluvia24h": 26.0,
+    "lluvia72h": 26.0,
+    "t": "2026-12-01T10:15:00-03:00"
+   },
+   {
+    "n": "Bonpland",
+    "lat": -29.819517,
+    "lon": -57.429814,
+    "lluvia24h": 21.0,
+    "lluvia72h": 21.0,
+    "t": "2026-12-01T10:30:00-03:00"
+   },
+   {
+    "n": "Libertad",
+    "lat": -30.014261,
+    "lon": -57.85945,
+    "lluvia24h": 21.0,
+    "lluvia72h": 21.0,
+    "t": "2026-12-01T10:00:00-03:00"
+   },
+   {
+    "n": "Chajar&#xED;",
+    "lat": -30.776241,
+    "lon": -58.141889,
+    "lluvia24h": 20.0,
+    "lluvia72h": 20.0,
+    "t": "2026-12-01T10:15:00-03:00"
+   },
+   {
+    "n": "San Jaime",
+    "lat": -30.337372,
+    "lon": -58.317145,
+    "lluvia24h": 19.0,
+    "lluvia72h": 19.0,
+    "t": "2026-12-01T10:30:00-03:00"
+   },
+   {
+    "n": "Federación",
+    "lat": null,
+    "lon": null,
+    "lluvia24h": 18.0,
+    "lluvia72h": 18.0,
+    "t": "2026-12-01T10:30:00-03:00"
+   },
+   {
+    "n": "Federaci&#xF3;n",
+    "lat": -30.992189,
+    "lon": -57.913847,
+    "lluvia24h": 18.0,
+    "lluvia72h": 18.0,
+    "t": "2026-12-01T10:30:00-03:00"
+   },
+   {
+    "n": "Dayman Ruta 3",
+    "lat": -31.459,
+    "lon": -57.903,
+    "lluvia24h": 17.0,
+    "lluvia72h": 17.0,
+    "t": "2026-12-01T10:15:00-03:00"
+   },
+   {
+    "n": "Salto Grande",
+    "lat": -31.272706,
+    "lon": -57.916594,
+    "lluvia24h": 16.0,
+    "lluvia72h": 16.0,
+    "t": "2026-12-01T10:30:00-03:00"
+   },
+   {
+    "n": "Baibene",
+    "lat": -29.6036,
+    "lon": -58.165178,
+    "lluvia24h": 16.0,
+    "lluvia72h": 16.0,
+    "t": "2026-12-01T10:15:00-03:00"
+   },
+   {
+    "n": "El Trompo",
+    "lat": -30.971026,
+    "lon": -58.247317,
+    "lluvia24h": 15.0,
+    "lluvia72h": 15.0,
+    "t": "2026-12-01T10:00:00-03:00"
    }
   ]
  },
  "rio": {
   "Salto": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": 8.38,
     "lluvia": 1.0
    },
-   "nivelHace24h": 8.06,
-   "nivelHace72h": 8.19,
-   "lluvia24h": 3.0,
-   "lluvia72h": 3.0,
+   "nivelHace24h": 8.02,
+   "nivelHace72h": 8.08,
+   "lluvia24h": 9.0,
+   "lluvia72h": 9.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1413,20 +1413,20 @@
      "min": 8.36,
      "ultimo": 8.38,
      "media": 8.37,
-     "lluvia": 3.0
+     "lluvia": 9.0
     }
    ]
   },
   "Puerto Concordia": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": 8.11,
-    "lluvia": 0.0
+    "lluvia": 1.0
    },
    "nivelHace24h": 7.8,
-   "nivelHace72h": 7.96,
-   "lluvia24h": 3.0,
-   "lluvia72h": 3.0,
+   "nivelHace72h": 7.84,
+   "lluvia24h": 8.0,
+   "lluvia72h": 8.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1494,24 +1494,24 @@
     },
     {
      "fecha": "2026-12-01",
-     "max": 8.11,
+     "max": 8.12,
      "min": 8.1,
      "ultimo": 8.11,
      "media": 8.1,
-     "lluvia": 3.0
+     "lluvia": 8.0
     }
    ]
   },
   "Salto Grande": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
-    "nivel": 34.54,
-    "lluvia": 0.0
+    "t": "2026-12-01T10:30:00-03:00",
+    "nivel": 34.56,
+    "lluvia": 1.0
    },
    "nivelHace24h": 34.36,
-   "nivelHace72h": 34.13,
-   "lluvia24h": 2.0,
-   "lluvia72h": 2.0,
+   "nivelHace72h": 34.09,
+   "lluvia24h": 16.0,
+   "lluvia72h": 16.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1579,24 +1579,24 @@
     },
     {
      "fecha": "2026-12-01",
-     "max": 34.54,
+     "max": 34.58,
      "min": 34.45,
-     "ultimo": 34.54,
-     "media": 34.5,
-     "lluvia": 2.0
+     "ultimo": 34.56,
+     "media": 34.51,
+     "lluvia": 16.0
     }
    ]
   },
   "Federación": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": 34.61,
-    "lluvia": 9.0
+    "lluvia": 0.0
    },
-   "nivelHace24h": 34.42,
-   "nivelHace72h": 34.15,
-   "lluvia24h": 12.0,
-   "lluvia72h": 12.0,
+   "nivelHace24h": 34.43,
+   "nivelHace72h": 34.16,
+   "lluvia24h": 18.0,
+   "lluvia72h": 18.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1668,32 +1668,32 @@
      "min": 34.52,
      "ultimo": 34.61,
      "media": 34.56,
-     "lluvia": 12.0
+     "lluvia": 18.0
     }
    ]
   },
   "Belén": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": null,
-    "lluvia": 0.0
+    "lluvia": 1.0
    },
    "nivelHace24h": null,
    "nivelHace72h": null,
-   "lluvia24h": 0.0,
-   "lluvia72h": 0.0,
+   "lluvia24h": 6.0,
+   "lluvia72h": 6.0,
    "dias": []
   },
   "Monte Caseros": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
-    "nivel": 5.5,
+    "t": "2026-12-01T10:30:00-03:00",
+    "nivel": 5.52,
     "lluvia": 1.0
    },
-   "nivelHace24h": 5.34,
-   "nivelHace72h": 4.75,
-   "lluvia24h": 1.0,
-   "lluvia72h": 1.0,
+   "nivelHace24h": 5.35,
+   "nivelHace72h": 4.76,
+   "lluvia24h": 12.0,
+   "lluvia72h": 12.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1761,36 +1761,36 @@
     },
     {
      "fecha": "2026-12-01",
-     "max": 5.5,
+     "max": 5.52,
      "min": 5.44,
-     "ultimo": 5.5,
+     "ultimo": 5.52,
      "media": 5.48,
-     "lluvia": 1.0
+     "lluvia": 12.0
     }
    ]
   },
   "Bonpland": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": null,
-    "lluvia": 1.0
+    "lluvia": 8.0
    },
    "nivelHace24h": null,
    "nivelHace72h": null,
-   "lluvia24h": 1.0,
-   "lluvia72h": 1.0,
+   "lluvia24h": 21.0,
+   "lluvia72h": 21.0,
    "dias": []
   },
   "Paso de los Libres": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": 7.69,
-    "lluvia": 0.0
+    "lluvia": 2.0
    },
    "nivelHace24h": 7.59,
-   "nivelHace72h": 6.99,
-   "lluvia24h": 0.0,
-   "lluvia72h": 0.0,
+   "nivelHace72h": 7.01,
+   "lluvia24h": 4.0,
+   "lluvia72h": 4.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1862,20 +1862,20 @@
      "min": 7.67,
      "ultimo": 7.69,
      "media": 7.68,
-     "lluvia": 0.0
+     "lluvia": 4.0
     }
    ]
   },
   "Yapeyú": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": 8.29,
-    "lluvia": 0.0
+    "lluvia": 3.0
    },
    "nivelHace24h": 8.26,
-   "nivelHace72h": 7.75,
-   "lluvia24h": 0.0,
-   "lluvia72h": 0.0,
+   "nivelHace72h": 7.76,
+   "lluvia24h": 3.0,
+   "lluvia72h": 3.0,
    "dias": [
     {
      "fecha": "2026-11-23",
@@ -1947,17 +1947,17 @@
      "min": 8.29,
      "ultimo": 8.29,
      "media": 8.29,
-     "lluvia": 0.0
+     "lluvia": 3.0
     }
    ]
   },
   "Santo Tomé": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
-    "nivel": 9.4,
+    "t": "2026-12-01T10:30:00-03:00",
+    "nivel": 9.33,
     "lluvia": 0.0
    },
-   "nivelHace24h": 10.53,
+   "nivelHace24h": 10.49,
    "nivelHace72h": 11.34,
    "lluvia24h": 0.0,
    "lluvia72h": 0.0,
@@ -2029,21 +2029,21 @@
     {
      "fecha": "2026-12-01",
      "max": 9.91,
-     "min": 9.4,
-     "ultimo": 9.4,
-     "media": 9.66,
+     "min": 9.33,
+     "ultimo": 9.33,
+     "media": 9.63,
      "lluvia": 0.0
     }
    ]
   },
   "Garruchos": {
    "ultimo": {
-    "t": "2026-12-01T09:00:00-03:00",
-    "nivel": 7.23,
+    "t": "2026-12-01T10:00:00-03:00",
+    "nivel": 7.15,
     "lluvia": 0.0
    },
-   "nivelHace24h": 9.38,
-   "nivelHace72h": 11.78,
+   "nivelHace24h": 9.3,
+   "nivelHace72h": 11.73,
    "lluvia24h": 0.0,
    "lluvia72h": 0.0,
    "dias": [
@@ -2114,21 +2114,21 @@
     {
      "fecha": "2026-12-01",
      "max": 8.0,
-     "min": 7.23,
-     "ultimo": 7.23,
-     "media": 7.62,
+     "min": 7.15,
+     "ultimo": 7.15,
+     "media": 7.57,
      "lluvia": 0.0
     }
    ]
   },
   "El Soberbio": {
    "ultimo": {
-    "t": "2026-12-01T09:30:00-03:00",
+    "t": "2026-12-01T10:30:00-03:00",
     "nivel": 3.5,
     "lluvia": 0.0
    },
-   "nivelHace24h": 4.08,
-   "nivelHace72h": 5.93,
+   "nivelHace24h": 4.05,
+   "nivelHace72h": 5.98,
    "lluvia24h": 0.0,
    "lluvia72h": 0.0,
    "dias": [
