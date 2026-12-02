@@ -1,11 +1,12 @@
 name: Recolector en vivo
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/30 * * * *"   # respaldo: GitHub a veces atrasa o salta horas los programados
   workflow_dispatch:
 permissions:
   contents: write
   pages: write
+  actions: write             # para encadenar la próxima tanda
 concurrency:
   group: vivo
   cancel-in-progress: false
@@ -14,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
+      - run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -25,3 +27,16 @@ jobs:
         run: |
           git config user.name recolector; git config user.email recolector@users.noreply.github.com
           python collector/vivo.py
+      # Al terminar, lanza la próxima tanda en vez de esperar al programado de GitHub.
+      # Solo si esta corrió más de 30 min, para que un error no quede relanzándose en bucle
+      # (en ese caso retoma el programado de respaldo).
+      - name: Encadenar la próxima tanda
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ $(( $(date +%s) - T0 )) -gt 1800 ]; then
+            gh workflow run vivo.yml --repo "$GITHUB_REPOSITORY" --ref main && echo "próxima tanda pedida"
+          else
+            echo "corrida corta: no encadeno, queda el programado de respaldo"
+          fi
