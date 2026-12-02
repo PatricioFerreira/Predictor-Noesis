@@ -1,1 +1,4 @@
 fecha,zona,tmax,tmin,mm,viento,dir,humedad,pmin,n,estacion
+2026-12-01,este,31.9,20.5,0.0,26,360,81,1002,26,SULS
+2026-12-01,montevideo,31.5,20.9,0.0,52,349,80,1002.4,27,SUMU
+2026-12-01,salto,26.1,20.7,10.0,32,326,83,1003.1,25,SUSO
