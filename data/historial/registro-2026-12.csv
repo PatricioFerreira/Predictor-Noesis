@@ -740,3 +740,6 @@ corrida,zona,hora_dato,temp_medida,temp_pronosticada,desvio,presion_hPa,presion_
 2026-12-04 10:46,salto,10:00,23,22.4,0.6,1024.0,1023.6,0.4,33,15,80,8.32,23.3,METAR SUSO (aeropuerto)
 2026-12-04 10:46,montevideo,10:00,23,21.9,1.1,1022.6,1022.3,0.3,33,22,280,,,METAR SUMU (aeropuerto)
 2026-12-04 10:46,este,10:00,24,21.6,2.4,1022.0,1021.7,0.3,31,26,310,,,METAR SULS (aeropuerto)
+2026-12-04 10:47,salto,10:00,23,22.4,0.6,1024.0,1023.6,0.4,33,15,80,8.32,23.3,METAR SUSO (aeropuerto)
+2026-12-04 10:47,montevideo,10:00,23,21.9,1.1,1022.6,1022.3,0.3,33,22,280,,,METAR SUMU (aeropuerto)
+2026-12-04 10:47,este,10:00,24,21.6,2.4,1022.0,1021.7,0.3,31,26,310,,,METAR SULS (aeropuerto)
