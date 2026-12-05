@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T01:02:18.779759+00:00",
+ "generado": "2026-12-05T01:12:41.617017+00:00",
  "zonas": {
   "salto": {
    "estacion": "SUSO",
@@ -950,10 +950,10 @@
     }
    ],
    "sesgo": {
-    "temp": 0.63,
-    "nTemp": 130,
+    "temp": 0.64,
+    "nTemp": 131,
     "presion": -0.45,
-    "nPresion": 130,
+    "nPresion": 131,
     "dias": 7
    },
    "horariaCorregida": [
@@ -1430,10 +1430,10 @@
     }
    ],
    "sesgo": {
-    "temp": -0.6,
-    "nTemp": 128,
+    "temp": -0.59,
+    "nTemp": 129,
     "presion": 0.51,
-    "nPresion": 128,
+    "nPresion": 129,
     "dias": 7
    },
    "horariaCorregida": [
