@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T15:01:11.924110+00:00",
+ "generado": "2026-12-05T16:01:10.115231+00:00",
  "ventanaDias": 30,
  "minimoN": 5,
  "zonas": {
@@ -58,53 +58,53 @@
    },
    "tmin": {
     "ecmwf": {
-     "mae": 1.39,
-     "sesgo": -0.02,
+     "mae": 1.4,
+     "sesgo": -0.01,
      "n": 27
     },
     "gfs": {
-     "mae": 1.78,
-     "sesgo": 0.54,
+     "mae": 1.77,
+     "sesgo": 0.56,
      "n": 27
     },
     "icon": {
-     "mae": 1.41,
-     "sesgo": -0.47,
+     "mae": 1.4,
+     "sesgo": -0.46,
      "n": 27
     },
     "gem": {
-     "mae": 1.64,
-     "sesgo": 0.09,
+     "mae": 1.62,
+     "sesgo": 0.1,
      "n": 27
     },
     "jma": {
-     "mae": 2.47,
-     "sesgo": 1.87,
+     "mae": 2.48,
+     "sesgo": 1.88,
      "n": 27
     },
     "arpege": {
-     "mae": 2.5,
-     "sesgo": 2.01,
+     "mae": 2.51,
+     "sesgo": 2.03,
      "n": 27
     },
     "ukmo": {
-     "mae": 1.47,
-     "sesgo": -0.64,
+     "mae": 1.46,
+     "sesgo": -0.62,
      "n": 27
     },
     "smn": {
-     "mae": 2.24,
-     "sesgo": -1.74,
+     "mae": 2.22,
+     "sesgo": -1.72,
      "n": 26
     },
     "inumet": {
-     "mae": 2.49,
-     "sesgo": -1.96,
+     "mae": 2.48,
+     "sesgo": -1.95,
      "n": 28
     },
     "nuestro": {
-     "mae": 1.37,
-     "sesgo": 0.09,
+     "mae": 1.38,
+     "sesgo": 0.1,
      "n": 28
     }
    },
@@ -303,43 +303,43 @@
    },
    "humedad": {
     "ecmwf": {
-     "mae": 10.81,
-     "sesgo": 9.63,
+     "mae": 10.78,
+     "sesgo": 9.59,
      "n": 27
     },
     "gfs": {
-     "mae": 7.96,
-     "sesgo": 3.22,
+     "mae": 8.0,
+     "sesgo": 3.19,
      "n": 27
     },
     "icon": {
-     "mae": 9.56,
-     "sesgo": 9.33,
+     "mae": 9.52,
+     "sesgo": 9.3,
      "n": 27
     },
     "gem": {
-     "mae": 7.44,
-     "sesgo": 3.89,
+     "mae": 7.41,
+     "sesgo": 3.85,
      "n": 27
     },
     "jma": {
-     "mae": 11.48,
-     "sesgo": 7.63,
+     "mae": 11.44,
+     "sesgo": 7.59,
      "n": 27
     },
     "arpege": {
-     "mae": 9.37,
-     "sesgo": -1.15,
+     "mae": 9.41,
+     "sesgo": -1.19,
      "n": 27
     },
     "ukmo": {
-     "mae": 8.11,
-     "sesgo": 5.59,
+     "mae": 8.07,
+     "sesgo": 5.56,
      "n": 27
     },
     "nuestro": {
-     "mae": 6.63,
-     "sesgo": 1.96,
+     "mae": 6.59,
+     "sesgo": 1.93,
      "n": 27
     }
    },
