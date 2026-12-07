@@ -1526,3 +1526,6 @@ corrida,zona,hora_dato,temp_medida,temp_pronosticada,desvio,presion_hPa,presion_
 2026-12-07 01:34,salto,01:00,20.3,25.1,2.9,1006.5,1004.9,1.6,51,9,10,7.51,23.79,SYNOP 86360 (INUMET)
 2026-12-07 01:34,montevideo,01:00,18,21.0,-3.0,1004.2,1004.3,-0.1,83,7,340,,,METAR SUMU (aeropuerto)
 2026-12-07 01:34,este,01:00,19,20.0,-1.0,1004.4,1004.6,-0.2,94,7,60,,,METAR SULS (aeropuerto)
+2026-12-07 01:34,salto,01:00,20.3,25.1,2.9,1006.5,1004.9,1.6,51,9,10,7.51,23.79,SYNOP 86360 (INUMET)
+2026-12-07 01:34,montevideo,01:00,18,21.0,-3.0,1004.2,1004.3,-0.1,83,7,340,,,METAR SUMU (aeropuerto)
+2026-12-07 01:34,este,01:00,19,20.0,-1.0,1004.4,1004.6,-0.2,94,7,60,,,METAR SULS (aeropuerto)
