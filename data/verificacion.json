@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T11:00:58.498205+00:00",
+ "generado": "2026-12-12T12:01:03.900942+00:00",
  "ventanaDias": 30,
  "minimoN": 5,
  "zonas": {
@@ -303,85 +303,85 @@
    },
    "humedad": {
     "ecmwf": {
-     "mae": 10.59,
-     "sesgo": 8.22,
+     "mae": 10.63,
+     "sesgo": 8.26,
      "n": 27
     },
     "gfs": {
-     "mae": 7.67,
-     "sesgo": 1.74,
+     "mae": 7.63,
+     "sesgo": 1.78,
      "n": 27
     },
     "icon": {
-     "mae": 9.96,
-     "sesgo": 9.15,
+     "mae": 10.0,
+     "sesgo": 9.19,
      "n": 27
     },
     "gem": {
-     "mae": 8.7,
-     "sesgo": 5.52,
+     "mae": 8.74,
+     "sesgo": 5.56,
      "n": 27
     },
     "jma": {
-     "mae": 12.0,
-     "sesgo": 8.96,
+     "mae": 12.04,
+     "sesgo": 9.0,
      "n": 27
     },
     "arpege": {
-     "mae": 11.0,
-     "sesgo": -2.04,
+     "mae": 11.04,
+     "sesgo": -2.0,
      "n": 27
     },
     "ukmo": {
-     "mae": 9.81,
-     "sesgo": 5.3,
+     "mae": 9.85,
+     "sesgo": 5.33,
      "n": 27
     },
     "nuestro": {
-     "mae": 7.59,
-     "sesgo": 1.89,
+     "mae": 7.63,
+     "sesgo": 1.93,
      "n": 27
     }
    },
    "pmin": {
     "ecmwf": {
-     "mae": 0.69,
-     "sesgo": -0.11,
+     "mae": 0.71,
+     "sesgo": -0.13,
      "n": 27
     },
     "gfs": {
-     "mae": 1.03,
-     "sesgo": -0.73,
+     "mae": 1.05,
+     "sesgo": -0.75,
      "n": 27
     },
     "icon": {
-     "mae": 0.69,
-     "sesgo": 0.08,
+     "mae": 0.71,
+     "sesgo": 0.06,
      "n": 27
     },
     "gem": {
-     "mae": 0.76,
-     "sesgo": -0.4,
+     "mae": 0.78,
+     "sesgo": -0.42,
      "n": 27
     },
     "jma": {
-     "mae": 1.0,
-     "sesgo": 0.19,
+     "mae": 1.02,
+     "sesgo": 0.17,
      "n": 27
     },
     "arpege": {
-     "mae": 0.87,
-     "sesgo": -0.36,
+     "mae": 0.89,
+     "sesgo": -0.37,
      "n": 27
     },
     "ukmo": {
-     "mae": 0.84,
-     "sesgo": -0.38,
+     "mae": 0.86,
+     "sesgo": -0.4,
      "n": 27
     },
     "nuestro": {
-     "mae": 0.7,
-     "sesgo": -0.07,
+     "mae": 0.71,
+     "sesgo": -0.09,
      "n": 27
     }
    }
@@ -1069,43 +1069,43 @@
    },
    "humedad": {
     "ecmwf": {
-     "mae": 7.08,
-     "sesgo": 6.15,
+     "mae": 7.12,
+     "sesgo": 6.12,
      "n": 26
     },
     "gfs": {
-     "mae": 5.27,
-     "sesgo": -0.35,
+     "mae": 5.31,
+     "sesgo": -0.38,
      "n": 26
     },
     "icon": {
-     "mae": 6.77,
-     "sesgo": 4.62,
+     "mae": 6.81,
+     "sesgo": 4.58,
      "n": 26
     },
     "gem": {
-     "mae": 6.92,
-     "sesgo": -0.77,
+     "mae": 6.88,
+     "sesgo": -0.81,
      "n": 26
     },
     "jma": {
-     "mae": 8.81,
-     "sesgo": 8.35,
+     "mae": 8.85,
+     "sesgo": 8.31,
      "n": 26
     },
     "arpege": {
-     "mae": 9.15,
-     "sesgo": 8.15,
+     "mae": 9.19,
+     "sesgo": 8.12,
      "n": 26
     },
     "ukmo": {
-     "mae": 6.23,
-     "sesgo": -1.62,
+     "mae": 6.27,
+     "sesgo": -1.65,
      "n": 26
     },
     "nuestro": {
-     "mae": 5.62,
-     "sesgo": 2.0,
+     "mae": 5.65,
+     "sesgo": 1.96,
      "n": 26
     }
    },
