@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T11:03:41.379243+00:00",
+ "generado": "2026-12-17T12:03:41.372347+00:00",
  "ventanaDias": 30,
  "minimoN": 5,
  "zonas": {
@@ -303,85 +303,85 @@
    },
    "humedad": {
     "ecmwf": {
-     "mae": 9.93,
-     "sesgo": 7.93,
+     "mae": 10.0,
+     "sesgo": 8.0,
      "n": 27
     },
     "gfs": {
-     "mae": 7.26,
-     "sesgo": -0.22,
+     "mae": 7.19,
+     "sesgo": -0.15,
      "n": 27
     },
     "icon": {
-     "mae": 10.48,
-     "sesgo": 9.81,
+     "mae": 10.56,
+     "sesgo": 9.89,
      "n": 27
     },
     "gem": {
      "mae": 9.3,
-     "sesgo": 5.96,
+     "sesgo": 6.04,
      "n": 27
     },
     "jma": {
      "mae": 11.07,
-     "sesgo": 7.07,
+     "sesgo": 7.15,
      "n": 27
     },
     "arpege": {
-     "mae": 11.44,
-     "sesgo": -2.63,
+     "mae": 11.37,
+     "sesgo": -2.56,
      "n": 27
     },
     "ukmo": {
-     "mae": 9.67,
-     "sesgo": 5.0,
+     "mae": 9.74,
+     "sesgo": 5.07,
      "n": 27
     },
     "nuestro": {
-     "mae": 7.93,
-     "sesgo": 1.56,
+     "mae": 7.85,
+     "sesgo": 1.63,
      "n": 27
     }
    },
    "pmin": {
     "ecmwf": {
-     "mae": 0.84,
-     "sesgo": -0.44,
+     "mae": 0.87,
+     "sesgo": -0.47,
      "n": 27
     },
     "gfs": {
-     "mae": 1.39,
-     "sesgo": -1.04,
+     "mae": 1.42,
+     "sesgo": -1.07,
      "n": 27
     },
     "icon": {
-     "mae": 0.87,
-     "sesgo": -0.15,
+     "mae": 0.9,
+     "sesgo": -0.18,
      "n": 27
     },
     "gem": {
-     "mae": 1.08,
-     "sesgo": -0.63,
+     "mae": 1.11,
+     "sesgo": -0.66,
      "n": 27
     },
     "jma": {
-     "mae": 1.04,
-     "sesgo": -0.3,
+     "mae": 1.07,
+     "sesgo": -0.33,
      "n": 27
     },
     "arpege": {
-     "mae": 1.03,
-     "sesgo": -0.56,
+     "mae": 1.05,
+     "sesgo": -0.59,
      "n": 27
     },
     "ukmo": {
-     "mae": 1.13,
-     "sesgo": -0.78,
+     "mae": 1.14,
+     "sesgo": -0.81,
      "n": 27
     },
     "nuestro": {
-     "mae": 0.89,
-     "sesgo": -0.39,
+     "mae": 0.92,
+     "sesgo": -0.42,
      "n": 27
     }
    }
