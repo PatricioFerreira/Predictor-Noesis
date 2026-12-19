@@ -1,33 +1,33 @@
 {
- "generado": "2026-12-19T01:53:58.700392+00:00",
+ "generado": "2026-12-19T02:03:58.744573+00:00",
  "ventanaDias": 30,
  "minimoN": 5,
  "zonas": {
   "salto": {
    "tmax": {
     "ecmwf": {
-     "mae": 1.66,
+     "mae": 1.65,
      "sesgo": -0.59,
      "n": 27
     },
     "gfs": {
-     "mae": 1.12,
-     "sesgo": 0.08,
+     "mae": 1.11,
+     "sesgo": 0.09,
      "n": 27
     },
     "icon": {
-     "mae": 1.24,
-     "sesgo": -0.43,
+     "mae": 1.25,
+     "sesgo": -0.42,
      "n": 27
     },
     "gem": {
-     "mae": 1.86,
-     "sesgo": -0.58,
+     "mae": 1.85,
+     "sesgo": -0.57,
      "n": 27
     },
     "jma": {
-     "mae": 2.24,
-     "sesgo": -1.3,
+     "mae": 2.23,
+     "sesgo": -1.29,
      "n": 27
     },
     "arpege": {
@@ -36,23 +36,23 @@
      "n": 27
     },
     "ukmo": {
-     "mae": 1.65,
+     "mae": 1.64,
      "sesgo": 0.69,
      "n": 27
     },
     "smn": {
      "mae": 1.58,
-     "sesgo": -0.32,
+     "sesgo": -0.31,
      "n": 26
     },
     "inumet": {
-     "mae": 1.41,
-     "sesgo": 0.71,
+     "mae": 1.4,
+     "sesgo": 0.72,
      "n": 28
     },
     "nuestro": {
-     "mae": 1.25,
-     "sesgo": 0.08,
+     "mae": 1.24,
+     "sesgo": 0.09,
      "n": 28
     }
    },
