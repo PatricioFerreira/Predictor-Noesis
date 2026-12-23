@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T03:04:41.775420+00:00",
+ "generado": "2026-12-23T04:04:41.757186+00:00",
  "ventanaDias": 30,
  "minimoN": 5,
  "zonas": {
@@ -686,85 +686,85 @@
    },
    "humedad": {
     "ecmwf": {
-     "mae": 6.11,
-     "sesgo": 3.0,
+     "mae": 6.15,
+     "sesgo": 3.04,
      "n": 27
     },
     "gfs": {
-     "mae": 10.52,
-     "sesgo": -9.78,
+     "mae": 10.48,
+     "sesgo": -9.74,
      "n": 27
     },
     "icon": {
-     "mae": 4.96,
-     "sesgo": 3.11,
+     "mae": 5.0,
+     "sesgo": 3.15,
      "n": 27
     },
     "gem": {
-     "mae": 7.89,
-     "sesgo": -2.85,
+     "mae": 7.85,
+     "sesgo": -2.81,
      "n": 27
     },
     "jma": {
-     "mae": 10.48,
-     "sesgo": 10.33,
+     "mae": 10.52,
+     "sesgo": 10.37,
      "n": 27
     },
     "arpege": {
-     "mae": 5.33,
-     "sesgo": 3.56,
+     "mae": 5.37,
+     "sesgo": 3.59,
      "n": 27
     },
     "ukmo": {
-     "mae": 10.41,
-     "sesgo": -10.26,
+     "mae": 10.37,
+     "sesgo": -10.22,
      "n": 27
     },
     "nuestro": {
-     "mae": 4.56,
-     "sesgo": 0.04,
+     "mae": 4.59,
+     "sesgo": 0.07,
      "n": 27
     }
    },
    "pmin": {
     "ecmwf": {
-     "mae": 0.93,
-     "sesgo": -0.81,
+     "mae": 0.95,
+     "sesgo": -0.83,
      "n": 27
     },
     "gfs": {
-     "mae": 1.84,
-     "sesgo": -1.71,
+     "mae": 1.86,
+     "sesgo": -1.73,
      "n": 27
     },
     "icon": {
-     "mae": 0.82,
-     "sesgo": -0.44,
+     "mae": 0.84,
+     "sesgo": -0.46,
      "n": 27
     },
     "gem": {
-     "mae": 1.1,
-     "sesgo": -0.83,
+     "mae": 1.12,
+     "sesgo": -0.85,
      "n": 27
     },
     "jma": {
      "mae": 1.34,
-     "sesgo": -0.51,
+     "sesgo": -0.53,
      "n": 27
     },
     "arpege": {
-     "mae": 1.15,
-     "sesgo": -0.7,
+     "mae": 1.17,
+     "sesgo": -0.72,
      "n": 27
     },
     "ukmo": {
-     "mae": 1.48,
-     "sesgo": -1.02,
+     "mae": 1.5,
+     "sesgo": -1.04,
      "n": 27
     },
     "nuestro": {
-     "mae": 0.84,
-     "sesgo": -0.5,
+     "mae": 0.87,
+     "sesgo": -0.53,
      "n": 27
     }
    }
@@ -1022,90 +1022,90 @@
    },
    "dir": {
     "ecmwf": {
-     "mae": 38.08,
-     "sesgo": -0.88,
+     "mae": 38.16,
+     "sesgo": -0.96,
      "n": 25
     },
     "gfs": {
-     "mae": 45.24,
-     "sesgo": -8.84,
+     "mae": 45.32,
+     "sesgo": -8.92,
      "n": 25
     },
     "icon": {
-     "mae": 31.04,
-     "sesgo": -22.56,
+     "mae": 31.12,
+     "sesgo": -22.64,
      "n": 25
     },
     "gem": {
-     "mae": 33.0,
-     "sesgo": 3.08,
+     "mae": 33.08,
+     "sesgo": 3.0,
      "n": 25
     },
     "jma": {
      "mae": 41.08,
-     "sesgo": -16.2,
+     "sesgo": -16.28,
      "n": 25
     },
     "arpege": {
-     "mae": 35.08,
-     "sesgo": -17.4,
+     "mae": 35.16,
+     "sesgo": -17.48,
      "n": 25
     },
     "ukmo": {
-     "mae": 40.4,
-     "sesgo": -9.36,
+     "mae": 40.48,
+     "sesgo": -9.44,
      "n": 25
     },
     "smn": {
      "mae": 53.88,
-     "sesgo": -19.96,
+     "sesgo": -20.04,
      "n": 26
     },
     "nuestro": {
-     "mae": 35.75,
-     "sesgo": -16.32,
+     "mae": 35.82,
+     "sesgo": -16.39,
      "n": 28
     }
    },
    "humedad": {
     "ecmwf": {
-     "mae": 7.56,
-     "sesgo": 6.28,
+     "mae": 7.6,
+     "sesgo": 6.32,
      "n": 25
     },
     "gfs": {
-     "mae": 5.44,
-     "sesgo": -2.56,
+     "mae": 5.4,
+     "sesgo": -2.52,
      "n": 25
     },
     "icon": {
-     "mae": 6.72,
-     "sesgo": 5.04,
+     "mae": 6.76,
+     "sesgo": 5.08,
      "n": 25
     },
     "gem": {
-     "mae": 6.6,
-     "sesgo": -0.44,
+     "mae": 6.56,
+     "sesgo": -0.4,
      "n": 25
     },
     "jma": {
-     "mae": 8.64,
-     "sesgo": 8.4,
+     "mae": 8.68,
+     "sesgo": 8.44,
      "n": 25
     },
     "arpege": {
-     "mae": 7.28,
-     "sesgo": 6.96,
+     "mae": 7.32,
+     "sesgo": 7.0,
      "n": 25
     },
     "ukmo": {
-     "mae": 6.6,
-     "sesgo": -3.24,
+     "mae": 6.56,
+     "sesgo": -3.2,
      "n": 25
     },
     "nuestro": {
-     "mae": 5.0,
-     "sesgo": 1.24,
+     "mae": 4.96,
+     "sesgo": 1.28,
      "n": 25
     }
    },
