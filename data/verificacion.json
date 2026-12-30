@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T22:00:18.200826+00:00",
+ "generado": "2026-12-30T23:00:18.224242+00:00",
  "ventanaDias": 30,
  "minimoN": 5,
  "zonas": {
@@ -686,43 +686,43 @@
    },
    "humedad": {
     "ecmwf": {
-     "mae": 5.25,
-     "sesgo": 3.39,
+     "mae": 5.29,
+     "sesgo": 3.43,
      "n": 28
     },
     "gfs": {
-     "mae": 8.43,
-     "sesgo": -6.86,
+     "mae": 8.39,
+     "sesgo": -6.82,
      "n": 28
     },
     "icon": {
-     "mae": 4.71,
-     "sesgo": 4.14,
+     "mae": 4.68,
+     "sesgo": 4.18,
      "n": 28
     },
     "gem": {
-     "mae": 7.86,
-     "sesgo": 0.0,
+     "mae": 7.82,
+     "sesgo": 0.04,
      "n": 28
     },
     "jma": {
-     "mae": 9.39,
-     "sesgo": 9.04,
+     "mae": 9.36,
+     "sesgo": 9.07,
      "n": 28
     },
     "arpege": {
-     "mae": 5.57,
-     "sesgo": 3.79,
+     "mae": 5.54,
+     "sesgo": 3.82,
      "n": 28
     },
     "ukmo": {
-     "mae": 9.96,
-     "sesgo": -9.32,
+     "mae": 9.93,
+     "sesgo": -9.29,
      "n": 28
     },
     "nuestro": {
-     "mae": 3.96,
-     "sesgo": 1.18,
+     "mae": 3.93,
+     "sesgo": 1.21,
      "n": 28
     }
    },
