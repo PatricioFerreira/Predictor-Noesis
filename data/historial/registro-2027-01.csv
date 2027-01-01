@@ -1,10 +1,4 @@
 corrida,zona,hora_dato,temp_medida,temp_pronosticada,desvio,presion_hPa,presion_pronosticada,desvio_presion,humedad,viento_kmh,viento_dir,rio_puerto_m,temp_represa,fuente
-2027-01-01 00:04,salto,23:00,16.7,22.4,1.6,1019.4,1018.3,1.1,44,7,140,12.2,0.0,SYNOP 86360 (INUMET)
-2027-01-01 00:04,montevideo,00:00,16,18.3,-2.3,1021,1019.8,1.2,63,9,20,,,METAR SUMU (aeropuerto)
-2027-01-01 00:04,este,00:00,16,16.6,-0.6,1020,1020.1,-0.1,77,11,20,,,METAR SULS (aeropuerto)
-2027-01-01 00:19,salto,23:00,16.7,22.4,1.6,1019.4,1018.3,1.1,44,7,140,12.2,0.0,SYNOP 86360 (INUMET)
-2027-01-01 00:19,montevideo,00:00,16,18.3,-2.3,1021,1019.8,1.2,63,9,20,,,METAR SUMU (aeropuerto)
-2027-01-01 00:19,este,00:00,16,16.6,-0.6,1020,1020.1,-0.1,77,11,20,,,METAR SULS (aeropuerto)
-2027-01-01 00:34,salto,00:00,16.4,22.4,1.6,1019.5,1018.3,1.2,44,7,140,12.18,21.84,SYNOP 86360 (INUMET)
-2027-01-01 00:34,montevideo,00:00,16,18.3,-2.3,1020.5,1019.8,0.7,63,9,20,,,METAR SUMU (aeropuerto)
-2027-01-01 00:34,este,00:00,16,16.6,-0.6,1020.9,1020.1,0.8,77,11,20,,,METAR SULS (aeropuerto)
+2027-01-01 00:44,salto,00:00,16.4,22.4,1.6,1019.5,1018.3,1.2,44,7,140,12.18,21.84,SYNOP 86360 (INUMET)
+2027-01-01 00:44,montevideo,00:00,16,18.3,-2.3,1020.5,1019.8,0.7,63,9,20,,,METAR SUMU (aeropuerto)
+2027-01-01 00:44,este,00:00,16,16.5,-0.5,1020.9,1020.1,0.8,77,11,20,,,METAR SULS (aeropuerto)
